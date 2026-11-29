@@ -20,7 +20,7 @@ Listen and read 100+ classic books in Turkish, Uzbek, English, Arabic and Spanis
 One app for owner, accountant, manager, chefs, warehouse, staff and customers, each with its own permissions. QR check-in with monthly reports, stock and expiry tracking, supplier debts, QR table ordering with card payment, and a bridge that prints paid orders on the kitchen printers.
 `React Native` `TypeScript` `Expo Router` `Supabase (Postgres, RLS, RPC)` · *private client project*
 
-### 🎙️ ALEX — real-time voice assistant
+### 🎙️ [ALEX](https://github.com/SuleymanKadamov/alex-voice-assistant) — real-time voice assistant
 Windows voice assistant on the Gemini Live API with tools for calendar, messaging, browser, media and files.
 `Python` `asyncio` `Gemini Live API`
 
