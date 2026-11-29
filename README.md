@@ -49,6 +49,6 @@ Bilingual (TR/EN) sites for Istanbul businesses:
 
 ## Contact
 
-📧 [qadamovsuleyman@gmail.com](mailto:qadamovsuleyman@gmail.com) · 🌍 [suleymankadamov.github.io](https://suleymankadamov.github.io) · 📍 Istanbul
+📧 [qadamovsuleyman@gmail.com](mailto:qadamovsuleyman@gmail.com) · 📱 [Fısıltı live app](https://kitap-app.expo.app) · 📍 Istanbul
 
 *Open to part-time and remote developer roles.*
