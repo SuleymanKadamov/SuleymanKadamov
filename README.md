@@ -12,7 +12,7 @@ I build real products end to end: design, frontend, backend and store release.
 
 ## Featured projects
 
-### 📚 [Fısıltı](https://kitap-app.expo.app) — audiobook & e-book app
+### 📚 [Fısıltı](https://github.com/SuleymanKadamov/fisilti-app) — audiobook & e-book app
 Listen and read 100+ classic books in Turkish, Uzbek, English, Arabic and Spanish. Google sign-in, subscriptions with a free trial, sleep timer, quote collections, AI narration.
 `React Native` `Expo` `Supabase` `Gemini TTS` · **[Live web version →](https://kitap-app.expo.app)**
 
